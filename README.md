@@ -26,7 +26,7 @@ It was created as part of the freeCodeCamp curriculum to practice basic web deve
 
 ## 🌐 Live Demo
 
-(You can add your GitHub Pages link here later)
+https://noeliadevs.github.io/cat-photo-app/
 
 ---
 
